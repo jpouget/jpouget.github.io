@@ -792,6 +792,873 @@
   jennie-pouget: true
   plugin: pubmed.py
   file: pubmed.yaml
+- id: doi:10.1016/J.SCHRES.2024.11.008
+  title: Association between maternal schizophrenia and risk of serious asthma exacerbations
+    in childhood
+  authors:
+  - J.G. Pouget
+  - E. Cohen
+  - J.G. Ray
+  - A.S. Wilton
+  - H.K. Brown
+  - N.R. Saunders
+  - C.L. Dennis
+  - A.C. Holloway
+  - K.M. Morrison
+  - G.E. Hanley
+  - T.F. Oberlander
+  - "A. B\xE9rard"
+  - K. Tu
+  - L.C. Barker
+  - S.N. Vigod
+  publisher: Schizophrenia Research
+  date: '2025-01-01'
+  link: https://doi.org/hczrkw
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/S41380-024-02703-5
+  title: Fine-mapping the CYP2A6 regional association with nicotine metabolism among
+    African American smokers
+  authors:
+  - Jennie G. Pouget
+  - Haidy Giratallah
+  - Alec W. R. Langlois
+  - Ahmed El-Boraie
+  - Caryn Lerman
+  - Jo Knight
+  - Lisa Sanderson Cox
+  - Nikki L. Nollen
+  - Jasjit S. Ahluwalia
+  - Christian Benner
+  - Meghan J. Chenoweth
+  - Rachel F. Tyndale
+  publisher: Molecular Psychiatry
+  date: '2024-08-31'
+  link: https://doi.org/hbxh2r
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3390/IJMS262412109
+  title: 'Molecular Signatures of Early-Onset Bipolar Disorder and Schizophrenia:
+    Transcriptomic and Machine-Learning Insights into Calcium and cAMP Signaling,
+    Including Sex-Specific Patterns'
+  authors:
+  - Sara Sadat Afjeh
+  - Sohom Dey
+  - Daniel Kiss
+  - Marcos Sanches
+  - Fernanda Dos Santos
+  - Jennie G. Pouget
+  - Niki Akbarian
+  - Shreejoy Tripathy
+  - "Vanessa F. Gon\xE7alves"
+  - James L. Kennedy
+  publisher: International Journal of Molecular Sciences
+  date: '2025-12-16'
+  link: https://doi.org/hczrkx
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/HMG/DDAD172
+  title: "<i>CYP2A6</i>\n                    associates with respiratory disease risk\
+    \ and younger age of diagnosis: a phenome-wide association Mendelian Randomization\
+    \ study"
+  authors:
+  - Haidy Giratallah
+  - Meghan J Chenoweth
+  - Jennie G Pouget
+  - Ahmed El-Boraie
+  - Alaa Alsaafin
+  - Caryn Lerman
+  - Jo Knight
+  - Rachel F Tyndale
+  publisher: Human Molecular Genetics
+  date: '2023-10-06'
+  link: https://doi.org/hbxh2j
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/S41431-023-01518-2
+  title: 'Associating CYP2A6 structural variants with ovarian and lung cancer risk
+    in the UK Biobank: replication and extension'
+  authors:
+  - Alec W. R. Langlois
+  - Jennie G. Pouget
+  - Jo Knight
+  - Meghan J. Chenoweth
+  - Rachel F. Tyndale
+  publisher: European Journal of Human Genetics
+  date: '2023-12-14'
+  link: https://doi.org/hczrkz
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/S41537-024-00440-W
+  title: Association study of the complement component C4 gene and suicide risk in
+    schizophrenia
+  authors:
+  - Mahbod Ebrahimi
+  - Kowsar Teymouri
+  - Cheng C. Chen
+  - Ayeshah G. Mohiuddin
+  - Jennie G. Pouget
+  - Vanessa F. Goncalves
+  - Arun K. Tiwari
+  - Clement C. Zai
+  - James L. Kennedy
+  publisher: Schizophrenia
+  date: '2024-02-10'
+  link: https://doi.org/hczrk2
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1111/PSYP.14481
+  title: 'Heart rate variability: Evaluating a potential biomarker of anxiety disorders'
+  authors:
+  - Julia Tomasi
+  - Clement C. Zai
+  - Jennie G. Pouget
+  - Arun K. Tiwari
+  - James L. Kennedy
+  publisher: Psychophysiology
+  date: '2023-11-21'
+  link: https://doi.org/gtfxqk
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.PSYCHRES.2024.116202
+  title: Sex-dependent association study of complement C4 gene with treatment-resistant
+    schizophrenia and hospitalization frequency
+  authors:
+  - Kowsar Teymouri
+  - Mahbod Ebrahimi
+  - Cheng C. Chen
+  - Venuja Sriretnakumar
+  - Ayeshah G. Mohiuddin
+  - Arun K. Tiwari
+  - Jennie G. Pouget
+  - Clement C. Zai
+  - James L. Kennedy
+  publisher: Psychiatry Research
+  date: '2024-12-01'
+  link: https://doi.org/hczrk3
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:001084789600012
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:001084789600012
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:001084789600020
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:001084789600020
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/S10038-023-01148-Y
+  title: Genotyping, characterization, and imputation of known and novel CYP2A6 structural
+    variants using SNP array data
+  authors:
+  - Alec W. R. Langlois
+  - Ahmed El-Boraie
+  - Jennie G. Pouget
+  - Lisa Sanderson Cox
+  - Jasjit S. Ahluwalia
+  - Koya Fukunaga
+  - Taisei Mushiroda
+  - Jo Knight
+  - Meghan J. Chenoweth
+  - Rachel F. Tyndale
+  publisher: Journal of Human Genetics
+  date: '2023-04-14'
+  link: https://doi.org/hczrk4
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000789022200226
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000789022200226
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/BRB3.2753
+  title: Exploring the association of interleukin polymorphisms with aggression and
+    internalizing behaviors in children and adolescents
+  authors:
+  - Jennie G. Pouget
+  - Lyubov Bryushkova
+  - Emiko Koyama
+  - Clement C. Zai
+  - Trehani M. Fonseka
+  - Daniel Mueller
+  - James L. Kennedy
+  - Joseph H. Beitchman
+  publisher: Brain and Behavior
+  date: '2022-09-28'
+  link: https://doi.org/hczrk5
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/CPT.2135
+  title: "Transferability of Ancestry\u2010Specific and Cross\u2010Ancestry CYP2A6\
+    \ Activity Genetic Risk Scores in African and European Populations"
+  authors:
+  - "Ahmed El\u2010Boraie"
+  - Meghan J. Chenoweth
+  - Jennie G. Pouget
+  - Neal L. Benowitz
+  - Koya Fukunaga
+  - Taisei Mushiroda
+  - Michiaki Kubo
+  - Nicole L. Nollen
+  - Lisa Sanderson Cox
+  - Caryn Lerman
+  - Jo Knight
+  - Rachel F. Tyndale
+  publisher: Clinical Pharmacology &amp; Therapeutics
+  date: '2021-01-01'
+  link: https://doi.org/hczrk6
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000535308200427
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000535308200427
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/S41380-019-0479-0
+  title: "The complement system in schizophrenia: where are we now and what\u2019\
+    s next?"
+  authors:
+  - Julia J. Woo
+  - Jennie G. Pouget
+  - Clement C. Zai
+  - James L. Kennedy
+  publisher: Molecular Psychiatry
+  date: '2019-08-22'
+  link: https://doi.org/gg3vqf
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3389/FPHAR.2019.01339
+  title: Association Study of the Complement Component C4 Gene in Tardive Dyskinesia
+  authors:
+  - Clement C. Zai
+  - Arun K. Tiwari
+  - Gwyneth C. Zai
+  - Natalie Freeman
+  - Jennie G. Pouget
+  - James Greco
+  - Maria Tampakeras
+  - Sajid A. Shaikh
+  - Deanna Herbert
+  - Heather Emmerson
+  - Sheraz Y. Cheema
+  - Nicole Braganza
+  - "Daniel J. M\xFCller"
+  - Aristotle N. Voineskos
+  - Gary Remington
+  - James L. Kennedy
+  publisher: Frontiers in Pharmacology
+  date: '2019-11-26'
+  link: https://doi.org/hczrk7
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/HMG/DDZ145
+  title: Cross-disorder analysis of schizophrenia and 19 immune-mediated diseases
+    identifies shared genetic risk
+  authors:
+  - Jennie G Pouget
+  - Buhm Han
+  - Yang Wu
+  - Emmanuel Mignot
+  - Hanna M Ollila
+  - Jonathan Barker
+  - Sarah Spain
+  - Nick Dand
+  - Richard Trembath
+  - Javier Martin
+  - Maureen D Mayes
+  - Lara Bossini-Castillo
+  - "Elena L\xF3pez-Isac"
+  - Ying Jin
+  - Stephanie A Santorico
+  - Richard A Spritz
+  - Hakon Hakonarson
+  - Constantin Polychronakos
+  - Soumya Raychaudhuri
+  - Jo Knight
+  publisher: Human Molecular Genetics
+  date: '2019-09-30'
+  link: https://doi.org/hczrk8
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000509665600433
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000509665600433
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.BIOPSYCH.2018.02.1175
+  title: A Comprehensive Analysis of Nuclear-Encoded Mitochondrial Genes in Schizophrenia
+  authors:
+  - "Vanessa F. Gon\xE7alves"
+  - Carolina Cappi
+  - Christian M. Hagen
+  - Adolfo Sequeira
+  - Marquis P. Vawter
+  - Andriy Derkach
+  - Clement C. Zai
+  - Paula L. Hedley
+  - Jonas Bybjerg-Grauholm
+  - Jennie G. Pouget
+  - Ari B. Cuperfain
+  - Patrick F. Sullivan
+  - Michael Christiansen
+  - James L. Kennedy
+  - Lei Sun
+  publisher: Biological Psychiatry
+  date: '2018-05-01'
+  link: https://doi.org/gdcwxc
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000509546600878
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000509546600878
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1017/S0033291717002665
+  title: Genetic risk scores and family history as predictors of schizophrenia in
+    Nordic registers
+  authors:
+  - Y. Lu
+  - J. G. Pouget
+  - O. A. Andreassen
+  - S. Djurovic
+  - T. Esko
+  - C. M. Hultman
+  - A. Metspalu
+  - L. Milani
+  - T. Werge
+  - P. F. Sullivan
+  publisher: Psychological Medicine
+  date: '2017-09-25'
+  link: https://doi.org/gbx8mk
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1080/15622975.2016.1262061
+  title: Impact of histamine receptors H1 and H3 polymorphisms on antipsychotic-induced
+    weight gain
+  authors:
+  - Arun K. Tiwari
+  - Danning Zhang
+  - Jennie G. Pouget
+  - Clement C. Zai
+  - Nabilah I. Chowdhury
+  - Eva J. Brandl
+  - Li Qin
+  - Natalie Freeman
+  - Jeffrey A. Lieberman
+  - Herbert Y. Meltzer
+  - James L. Kennedy
+  - "Daniel J. M\xFCller"
+  publisher: The World Journal of Biological Psychiatry
+  date: '2016-12-15'
+  link: https://doi.org/hczrk9
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.PSYCHRES.2017.12.025
+  title: Joint evaluation of serum C-Reactive Protein levels and polygenic risk scores
+    as risk factors for schizophrenia
+  authors:
+  - Vishwajit L. Nimgaonkar
+  - Faith Dickerson
+  - Jennie G. Pouget
+  - Kodavali Chowdari
+  - "Colm O\u2019Dushlaine"
+  - Joel Wood
+  - Lambertus Klei
+  - Bernie Devlin
+  - Robert Yolken
+  publisher: Psychiatry Research
+  date: '2018-03-01'
+  link: https://doi.org/gc64j4
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/SCHBUL/SBY038
+  title: The Emerging Immunogenetic Architecture of Schizophrenia
+  authors:
+  - Jennie G Pouget
+  publisher: Schizophrenia Bulletin
+  date: '2018-04-26'
+  link: https://doi.org/gd6jmv
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/NG.3572
+  title: A method to decipher pleiotropy by detecting underlying heterogeneity driven
+    by hidden subgroups applied to autoimmune and neuropsychiatric diseases
+  authors:
+  - Buhm Han
+  - Jennie G Pouget
+  - Kamil Slowikowski
+  - Eli Stahl
+  - Cue Hyunkyu Lee
+  - Dorothee Diogo
+  - Xinli Hu
+  - Yu Rang Park
+  - Eunji Kim
+  - Peter K Gregersen
+  - "Solbritt Rantap\xE4\xE4 Dahlqvist"
+  - Jane Worthington
+  - Javier Martin
+  - Steve Eyre
+  - Lars Klareskog
+  - Tom Huizinga
+  - Wei-Min Chen
+  - Suna Onengut-Gumuscu
+  - Stephen S Rich
+  - Naomi R Wray
+  - Soumya Raychaudhuri
+  publisher: Nature Genetics
+  date: '2016-05-16'
+  link: https://doi.org/f3rj48
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/NG.3528
+  title: Analysis of five chronic inflammatory diseases identifies 27 new associations
+    and highlights disease-specific patterns at shared loci
+  authors:
+  - David Ellinghaus
+  - Luke Jostins
+  - Sarah L Spain
+  - Adrian Cortes
+  - "J\xF6rn Bethune"
+  - Buhm Han
+  - Yu Rang Park
+  - Soumya Raychaudhuri
+  - Jennie G Pouget
+  - "Matthias H\xFCbenthal"
+  - Trine Folseraas
+  - Yunpeng Wang
+  - Tonu Esko
+  - Andres Metspalu
+  - Harm-Jan Westra
+  - Lude Franke
+  - Tune H Pers
+  - Rinse K Weersma
+  - Valerie Collij
+  - Mauro D'Amato
+  - Jonas Halfvarson
+  - Anders Boeck Jensen
+  - Wolfgang Lieb
+  - Franziska Degenhardt
+  - Andreas J Forstner
+  - Andrea Hofmann
+  - Stefan Schreiber
+  - Ulrich Mrowietz
+  - Brian D Juran
+  - Konstantinos N Lazaridis
+  - "S\xF8ren Brunak"
+  - Anders M Dale
+  - Richard C Trembath
+  - Stephan Weidinger
+  - Michael Weichenthal
+  - Eva Ellinghaus
+  - James T Elder
+  - Jonathan N W N Barker
+  - Ole A Andreassen
+  - Dermot P McGovern
+  - Tom H Karlsen
+  - Jeffrey C Barrett
+  - Miles Parkes
+  - Matthew A Brown
+  - Andre Franke
+  publisher: Nature Genetics
+  date: '2016-03-14'
+  link: https://doi.org/f3m3v2
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1177/0271678X15626719
+  title: Cerebrovascular and microglial states are not altered by functional neuroinflammatory
+    gene variant
+  authors:
+  - Daniel Felsky
+  - Philip L De Jager
+  - Julie A Schneider
+  - Konstantinos Arfanakis
+  - Debra A Fleischman
+  - Zoe Arvanitakis
+  - William G Honer
+  - Jennie G Pouget
+  - Romina Mizrahi
+  - Bruce G Pollock
+  - James L Kennedy
+  - David A Bennett
+  - Aristotle N Voineskos
+  publisher: Journal of Cerebral Blood Flow &amp; Metabolism
+  date: '2016-01-13'
+  link: https://doi.org/hczrmb
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000386034800084
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000386034800084
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/SCHBUL/SBW059
+  title: Genome-Wide Association Studies Suggest Limited Immune Gene Enrichment in
+    Schizophrenia Compared to 5 Autoimmune Diseases
+  authors:
+  - Jennie G. Pouget
+  - "Vanessa F. Gon\xE7alves"
+  - Sarah L. Spain
+  - Hilary K. Finucane
+  - Soumya Raychaudhuri
+  - James L. Kennedy
+  - Jo Knight
+  publisher: Schizophrenia Bulletin
+  date: '2016-05-30'
+  link: https://doi.org/f88j3s
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/ACN3.369
+  title: Genomics implicates adaptive and innate immunity in Alzheimer's and Parkinson's
+    diseases
+  authors:
+  - Sarah A. Gagliano
+  - Jennie G. Pouget
+  - John Hardy
+  - Jo Knight
+  - Michael R. Barnes
+  - Mina Ryten
+  - Michael E. Weale
+  publisher: Annals of Clinical and Translational Neurology
+  date: '2016-11-04'
+  link: https://doi.org/gst7bs
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/SCHBUL/SBV191
+  title: "Increased Nigral<i>SLC6A3</i>Activity in Schizophrenia Patients: Findings\
+    \ From the Toronto\u2013McLean Cohorts"
+  authors:
+  - James L. Kennedy
+  - Nian Xiong
+  - Jinlong Yu
+  - Clement C. Zai
+  - Jennie G. Pouget
+  - Jie Li
+  - Kefu Liu
+  - Hong Qing
+  - Tao Wang
+  - Eden Martin
+  - Deborah L. Levy
+  - Zhicheng Lin
+  publisher: Schizophrenia Bulletin
+  date: '2015-12-26'
+  link: https://doi.org/hczrmc
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/JOURNAL.PMED.1001976
+  title: 'Investigating the Causal Relationship of C-Reactive Protein with 32 Complex
+    Somatic and Psychiatric Outcomes: A Large-Scale Cross-Consortium Mendelian Randomization
+    Study'
+  authors:
+  - Bram. P. Prins
+  - Ali Abbasi
+  - Anson Wong
+  - Ahmad Vaez
+  - Ilja Nolte
+  - Nora Franceschini
+  - Philip E. Stuart
+  - Javier Guterriez Achury
+  - Vanisha Mistry
+  - Jonathan P. Bradfield
+  - Ana M. Valdes
+  - Jose Bras
+  - Aleksey Shatunov
+  - Chen Lu
+  - Buhm Han
+  - Soumya Raychaudhuri
+  - Steve Bevan
+  - Maureen D. Mayes
+  - Lam C. Tsoi
+  - Evangelos Evangelou
+  - Rajan P. Nair
+  - Struan F. A. Grant
+  - Constantin Polychronakos
+  - Timothy R. D. Radstake
+  - David A. van Heel
+  - Melanie L. Dunstan
+  - Nicholas W. Wood
+  - Ammar Al-Chalabi
+  - Abbas Dehghan
+  - Hakon Hakonarson
+  - Hugh S. Markus
+  - James T. Elder
+  - Jo Knight
+  - Dan E. Arking
+  - Timothy D. Spector
+  - Bobby P. C. Koeleman
+  - Cornelia M. van Duijn
+  - Javier Martin
+  - Andrew P. Morris
+  - Rinse K. Weersma
+  - Cisca Wijmenga
+  - Patricia B. Munroe
+  - John R. B. Perry
+  - Jennie G. Pouget
+  - Yalda Jamshidi
+  - Harold Snieder
+  - Behrooz Z. Alizadeh
+  publisher: PLOS Medicine
+  date: '2016-06-21'
+  link: https://doi.org/f8ssp8
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1097/YPG.0000000000000148
+  title: "Rapporteur summaries of plenary, symposia, and oral sessions from the XXIIIrd\
+    \ World Congress of Psychiatric Genetics Meeting in Toronto, Canada, 16\u2013\
+    20 October 2015"
+  authors:
+  - Gwyneth Zai
+  - Bonnie Alberry
+  - Janine Arloth
+  - "Zs\xF3fia B\xE1nlaki"
+  - Cristina Bares
+  - Erik Boot
+  - Caroline Camilo
+  - Kartikay Chadha
+  - Qi Chen
+  - Christopher B. Cole
+  - Katherine T. Cost
+  - Megan Crow
+  - Ibene Ekpor
+  - Sascha B. Fischer
+  - Laura Flatau
+  - Sarah Gagliano
+  - Umut Kirli
+  - Prachi Kukshal
+  - Viviane Labrie
+  - Maren Lang
+  - Tristram A. Lett
+  - Elisabetta Maffioletti
+  - Robert Maier
+  - Marina Mihaljevic
+  - Kirti Mittal
+  - Eric T. Monson
+  - "Niamh L. O\u2019Brien"
+  - "S\xF8ren D. \xD8stergaard"
+  - Ellen Ovenden
+  - Sejal Patel
+  - Roseann E. Peterson
+  - Jennie G. Pouget
+  - Diego L. Rovaris
+  - Lauren Seaman
+  - Bhagya Shankarappa
+  - Fotis Tsetsos
+  - Andrea Vereczkei
+  - Chenyao Wang
+  - Khethelo Xulu
+  - Ryan K.C. Yuen
+  - Jingjing Zhao
+  - Clement C. Zai
+  - James L. Kennedy
+  publisher: Psychiatric Genetics
+  date: '2016-12-01'
+  link: https://doi.org/f3vdjs
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2217/PGS.14.158
+  title: "Investigation of\n            <i>TSPO</i>\n            Variants in Schizophrenia\
+    \ and Antipsychotic Treatment Outcomes"
+  authors:
+  - Jennie G Pouget
+  - "Vanessa F Gon\xE7alves"
+  - Erika L Nurmi
+  - "Christopher P\_Laughlin"
+  - Karyn S Mallya
+  - James T McCracken
+  - Michael G Aman
+  - Christopher J McDougle
+  - Lawrence Scahill
+  - Virginia L Misener
+  - Arun K Tiwari
+  - Clement C Zai
+  - Eva J Brandl
+  - Daniel Felsky
+  - Amy Q Leung
+  - Jeffrey A Lieberman
+  - Herbert Y Meltzer
+  - Steven G Potkin
+  - Charlotte Niedling
+  - Werner Steimer
+  - Stefan Leucht
+  - Jo Knight
+  - "Daniel J M\xFCller"
+  - James L Kennedy
+  publisher: Pharmacogenomics
+  date: '2015-01-01'
+  link: https://doi.org/f6v2ff
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000366597700391
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000366597700391
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000352207500214
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000352207500214
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000339769200155
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000339769200155
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000334101800230
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000334101800230
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000209831700010
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000209831700010
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-1-4939-0956-8_14
+  title: Pharmacogenetics of Antipsychotic Treatment in Schizophrenia
+  authors:
+  - Jennie G. Pouget
+  - "Daniel J. M\xFCller"
+  publisher: Methods in Molecular Biology
+  date: '2014-01-01'
+  link: https://doi.org/hczrmd
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/KI.2013.547
+  title: The three-year incidence of fracture in chronic kidney disease
+  authors:
+  - Kyla L. Naylor
+  - Eric McArthur
+  - William D. Leslie
+  - Lisa-Ann Fraser
+  - Sophie A. Jamal
+  - Suzanne M. Cadarette
+  - Jennie G. Pouget
+  - Charmaine E. Lok
+  - Anthony B. Hodsman
+  - Jonathan D. Adachi
+  - Amit X. Garg
+  publisher: Kidney International
+  date: '2014-10-01'
+  link: https://doi.org/f6kjs7
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1128/AEM.00355-13
+  title: "Characterization of\n            <i>bla</i>\n            <sub>SHV</sub>\n\
+    \            Genes on Plasmids from Escherichia coli and Salmonella enterica Isolates\
+    \ from Canadian Food Animals (2006-2007)"
+  authors:
+  - Jennie G. Pouget
+  - Fiona J. Coutinho
+  - Richard J. Reid-Smith
+  - Patrick Boerlin
+  publisher: Applied and Environmental Microbiology
+  date: '2013-06-15'
+  link: https://doi.org/f4zjc5
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1053/J.AJKD.2012.01.013
+  title: 'Fracture Risk in Living Kidney Donors: A Matched Cohort Study'
+  authors:
+  - Amit X. Garg
+  - Jennie Pouget
+  - Ann Young
+  - Anjie Huang
+  - Neil Boudville
+  - Anthony Hodsman
+  - Jonathan D. Adachi
+  - William D. Leslie
+  - Suzanne M. Cadarette
+  - Charmaine E. Lok
+  - Mauricio Monroy-Cuadros
+  - G.V. Ramesh Prasad
+  - Sonia M. Thomas
+  - Kyla Naylor
+  - Darin Treleavan
+  publisher: American Journal of Kidney Diseases
+  date: '2012-06-01'
+  link: https://doi.org/hczrmf
+  orcid: 0000-0001-6553-3383
+  plugin: orcid.py
+  file: orcid.yaml
 - name: pubmed
   data: pubmed
   plugin: sources.py
